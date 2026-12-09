@@ -1,27 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Curriculum</title>
+    <title>Portal de Currículums Profesionales</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
-        <h1>Curriculum Profecional</h1>
+        <h1>Currículum Profesional</h1>
         <nav>
             <ul>
-                <li><a href="Curriculum-Yael.html">Curriculum </a></li>
-                <li><a href="Curriculum-Leonardo.html">Curriculum Leonardo</a></li>
-                <li><a href="Curriculum-Ricardo.html">Curriculum Ricardo</a></li>
+                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li><a href="Curriculum-Yael.html">Currículum Yael</a></li>
+                <li><a href="Curriculum-Leonardo.html">Currículum Leonardo</a></li>
+                <li><a href="Curriculum-Ricardo.html">Currículum Ricardo</a></li>
             </ul>
         </nav>
     </header>
-    <main>
 
+    <main id="contenedorPrincipal">
+        <section class="encabezado-cv">
+            <h2>Directorio de Perfiles</h2>
+            <p class="puesto">Selecciona un candidato para ver su experiencia y formación</p>
+        </section>
+
+        <section class="grid-perfiles">
+            <article class="tarjeta-perfil">
+                <h3>Yael Mendoza Ríos</h3>
+                <p class="puesto">Ventas, inventario y atención a clientes</p>
+                <p class="resumen">2 años de experiencia en piso de venta, cobro en caja, punto de venta y control de mercancía.</p>
+                <a href="Curriculum-Yael.html" class="boton-ver">Ver Currículum</a>
+            </article>
+
+            <article class="tarjeta-perfil">
+                <h3>Leonardo</h3>
+                <p class="puesto">Área o puesto principal</p>
+                <p class="resumen">Breve resumen de su experiencia, habilidades clave o formación académica.</p>
+                <a href="Curriculum-Leonardo.html" class="boton-ver">Ver Currículum</a>
+            </article>
+
+            <article class="tarjeta-perfil">
+                <h3>Ricardo</h3>
+                <p class="puesto">Área o puesto principal</p>
+                <p class="resumen">Breve resumen de su experiencia, habilidades clave o formación académica.</p>
+                <a href="Curriculum-Ricardo.html" class="boton-ver">Ver Currículum</a>
+            </article>
+        </section>
     </main>
+
     <footer>
-        <p>©Dererchos reservados 2026.</p>
+        <p>&copy; Derechos reservados 2026.</p>
     </footer>
-    
 </body>
 </html>

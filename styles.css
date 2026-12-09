@@ -1,0 +1,209 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(145, 162, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2c3e50;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Navegación superior */
+header {
+    width: 100%;
+    max-width: 800px;
+    background-color: #ffffff;
+    padding: 15px 25px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+header h1 {
+    font-size: 1.3rem;
+    color: #1e3a8a;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3b82f6;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+nav a:hover, nav a.activo {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+}
+
+/* Contenedor tipo hoja de currículum */
+#contenedorPrincipal {
+    background-color: aliceblue;
+    width: 100%;
+    max-width: 800px;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Datos personales */
+.encabezado-cv {
+    border-bottom: 2px solid #93c5fd;
+    padding-bottom: 15px;
+}
+
+.encabezado-cv h2 {
+    font-size: 2rem;
+    color: #1e3a8a;
+}
+
+.puesto {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #3b82f6;
+    margin-top: 2px;
+}
+
+.contacto {
+    font-size: 0.95rem;
+    color: #475569;
+    margin-top: 6px;
+}
+
+/* Secciones internas */
+.seccion h3 {
+    font-size: 1.2rem;
+    color: #1e3a8a;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.experiencia-item {
+    margin-bottom: 15px;
+}
+
+.experiencia-item:last-child {
+    margin-bottom: 0;
+}
+
+h4 {
+    font-size: 1.05rem;
+    color: #0f172a;
+}
+
+.fecha {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-style: italic;
+    margin-bottom: 6px;
+}
+
+.seccion ul {
+    padding-left: 20px;
+}
+
+.seccion li {
+    margin-bottom: 5px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+    #contenedorPrincipal {
+        padding: 25px 20px;
+    }
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Cuadrícula de tarjetas en la página de inicio */
+.grid-perfiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-perfil {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta-perfil:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta-perfil h3 {
+    color: #1e3a8a;
+    font-size: 1.2rem;
+}
+
+.tarjeta-perfil .resumen {
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+.boton-ver {
+    display: inline-block;
+    text-align: center;
+    background-color: #3b82f6;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-top: 8px;
+    transition: background-color 0.2s;
+}
+
+.boton-ver:hover {
+    background-color: #1d4ed8;
+}
+
+/* Pie de página */
+footer {
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+    color: #1e3a8a;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-top: 20px;
+    padding: 10px;
+}
