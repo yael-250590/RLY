@@ -13,7 +13,6 @@ body {
     padding: 55px 60px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 
-    /* Acomodo en cuadrícula directamente en el body */
     display: grid;
     grid-template-columns: 230px minmax(0, 1fr) minmax(0, 1fr);
     grid-template-areas:
@@ -29,7 +28,6 @@ body > div {
     min-width: 0;
 }
 
-/* --- PERFIL (Foto y Nombre) --- */
 #perfil {
     grid-area: perfil;
     display: flex;
@@ -117,7 +115,7 @@ p {
 #contacto p:nth-of-type(2)::before { content: "✉️"; }
 #contacto p:nth-of-type(3)::before { content: "📍"; }
 
-/* --- COLUMNA DERECHA (En línea vertical) --- */
+
 #contexto {
     grid-area: contexto;
     text-align: justify;
@@ -143,7 +141,7 @@ p {
     margin-bottom: 2px;
 }
 
-/* --- FILA INFERIOR EN DOS COLUMNAS --- */
+
 #mas {
     grid-area: mas;
 }
@@ -157,7 +155,7 @@ p {
     grid-area: idiomas;
 }
 
-/* --- RESPONSIVO (Pantallas pequeñas) --- */
+
 @media (max-width: 720px) {
     body {
         margin: 20px;
