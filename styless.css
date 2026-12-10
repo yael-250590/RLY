@@ -1,0 +1,179 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 55px 60px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas:
+        "perfil   perfil   perfil"
+        "contacto contexto contexto"
+        "contacto datos    datos"
+        ".        empresa  empresa"
+        ".        mas      idiomas";
+    gap: 28px 45px;
+}
+
+body > div {
+    min-width: 0;
+}
+
+#perfil {
+    grid-area: perfil;
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-bottom: 15px;
+}
+
+#perfil img {
+    width: 185px;
+    height: 185px;
+    border-radius: 50%;
+    object-fit: cover;
+    padding: 6px;
+    border: 2px solid #b3b3b3;
+    outline: 2px solid #b3b3b3;
+    outline-offset: 6px;
+    flex-shrink: 0;
+}
+
+#perfil h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #111111;
+    text-transform: uppercase;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+}
+
+#contacto h1,
+#datos h1,
+#empresa h1,
+#idiomas h1,
+#mas h1 {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #111111;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    letter-spacing: 0.5px;
+}
+
+#contexto h3 {
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: #111111;
+    margin-bottom: 6px;
+}
+
+p {
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: #444444;
+    margin-bottom: 6px;
+}
+
+#contacto {
+    grid-area: contacto;
+}
+
+#contacto p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    font-size: 0.84rem;
+    overflow-wrap: anywhere;
+}
+
+#contacto p::before {
+    content: "";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    background-color: #111111;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 0.8rem;
+    flex-shrink: 0;
+}
+
+#contacto p:nth-of-type(1)::before { content: "📞"; }
+#contacto p:nth-of-type(2)::before { content: "✉️"; }
+#contacto p:nth-of-type(3)::before { content: "📍"; }
+
+
+#contexto {
+    grid-area: contexto;
+    text-align: justify;
+}
+
+#datos {
+    grid-area: datos;
+}
+
+#datos p:first-of-type {
+    font-weight: 800;
+    color: #111111;
+    margin-bottom: 2px;
+}
+
+#empresa {
+    grid-area: empresa;
+}
+
+#empresa p:first-of-type {
+    font-weight: 800;
+    color: #111111;
+    margin-bottom: 2px;
+}
+
+
+#mas {
+    grid-area: mas;
+}
+
+#mas p::before {
+    content: "- ";
+    font-weight: 600;
+}
+
+#idiomas {
+    grid-area: idiomas;
+}
+
+
+@media (max-width: 720px) {
+    body {
+        margin: 20px;
+        padding: 30px 25px;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "perfil"
+            "contacto"
+            "contexto"
+            "datos"
+            "empresa"
+            "mas"
+            "idiomas";
+    }
+
+    #perfil {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+}
